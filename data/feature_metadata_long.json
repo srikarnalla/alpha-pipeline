@@ -1,0 +1,35 @@
+{
+  "feature_columns": [
+    "mom_5",
+    "mom_21",
+    "mom_63",
+    "mom_126",
+    "rsi_14",
+    "zscore_20",
+    "dist_from_high_63",
+    "dist_from_low_63",
+    "vol_21",
+    "vol_63",
+    "vol_ewma_21",
+    "dollar_vol",
+    "avg_dvol_21",
+    "obv",
+    "cs_rank_mom_21",
+    "cs_rank_mom_126",
+    "cs_rank_vol_21",
+    "cs_rank_dvol",
+    "rel_ret_21"
+  ],
+  "target_columns": [
+    "fwd_ret_5d",
+    "fwd_ret_10d",
+    "fwd_ret_21d"
+  ],
+  "n_samples": 233242,
+  "date_range": [
+    "2016-07-08",
+    "2026-12-10"
+  ],
+  "n_stocks": 99,
+  "format": "long_panel"
+}
